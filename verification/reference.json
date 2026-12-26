@@ -1,0 +1,14 @@
+{
+  "target": "0.27.2",
+  "build": "3204",
+  "unity_uuid": "0aa7ef0c-d9a7-3451-b3d4-7e20a2528898",
+  "methods_checked": 36,
+  "fields_checked": 21,
+  "exports_checked": 39,
+  "sha256": {
+    "Info.plist": "f806af0782103cf0b9eded8a1adf1c1874255d448ba07eb85975ff8041f3981c",
+    "UnityFramework": "dcfde32e37550d51d585dbe7755114481dbbdfdb0ddd17695defd4f58e6f6fde",
+    "global-metadata.dat": "cad286d997e1f6b38b2efa6da46f9692dc0be3aae9e3914ee8c2510231fc0457"
+  },
+  "scope": "static contract verification; no iOS compilation or target execution"
+}
