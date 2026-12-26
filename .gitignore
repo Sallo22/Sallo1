@@ -1,5 +1,11 @@
-.DS_Store
-Vendor/
-dist/
-*.xcuserstate
-xcuserdata/
+.reference/
+.analysis_deps/
+.build/
+build/
+__pycache__/
+*.pyc
+*.ipa
+*.app/
+*.p12
+*.mobileprovision
+*.key
